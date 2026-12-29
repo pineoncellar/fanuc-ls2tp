@@ -1,0 +1,12 @@
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.spec
+wheels/
+*.egg-info
+.venv
+pytest-of-*/
+.pytest_tmp/
+.pytest_cache/
+.tmp/

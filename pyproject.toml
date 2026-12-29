@@ -1,0 +1,18 @@
+[project]
+name = "fanuc-ls2tp"
+version = "0.1.0"
+description = "一个读取 .rgx 配置并离线将 FANUC .LS 编译为二进制 .TP 的工具"
+readme = "README.md"
+authors = [{ name = "pine", email = "dijsds@163.com" }]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+fanuc-ls2tp = "fanuc_ls2tp.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = ["pyinstaller>=6.22.3", "pytest>=9.2.0"]
